@@ -1,0 +1,16 @@
+{
+  "name": "nodejs-lab",
+  "version": "1.0.0",
+  "description": "Лабораторна робота — Основи роботи з Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js",
+    "express": "node app.js",
+    "hello": "node hello.js",
+    "modules": "node modules_demo.js",
+    "custom": "node main.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
